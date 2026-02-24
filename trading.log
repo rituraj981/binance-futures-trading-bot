@@ -1,0 +1,14 @@
+2026-02-21 17:52:54,939 - TradingBot - INFO - Testnet Connection Verified. Current USDT Balance: 5000.00000000
+2026-02-21 17:53:08,000 - TradingBot - INFO - Successfully initialized Binance Futures Testnet Client.
+2026-02-21 17:53:08,000 - TradingBot - INFO - Preparing to place BUY MARKET order for 0.001 BTCUSDT...
+2026-02-21 17:53:08,728 - TradingBot - ERROR - Order Placement Failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-21 17:53:08,770 - TradingBot - ERROR - CLI Error: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-21 17:53:16,313 - TradingBot - INFO - Successfully initialized Binance Futures Testnet Client.
+2026-02-21 17:53:16,321 - TradingBot - INFO - Preparing to place SELL LIMIT order for 0.001 BTCUSDT...
+2026-02-21 17:53:17,437 - TradingBot - INFO - Order Placed Successfully! ID: 12440292072, Status: NEW
+2026-02-21 17:58:56 | INFO     | client | Binance Futures Testnet Client initialized securely.
+2026-02-21 17:58:56 | INFO     | orders | Initiating BUY MARKET order for 0.001 BTCUSDT...
+2026-02-21 17:58:57 | ERROR    | orders | Binance API Error [400]: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-21 18:00:05 | INFO     | client | Binance Futures Testnet Client initialized securely.
+2026-02-21 18:00:05 | INFO     | orders | Initiating BUY MARKET order for 0.005 BTCUSDT...
+2026-02-21 18:00:06 | INFO     | orders | Order Success! ID: 12440406144 | Status: NEW
